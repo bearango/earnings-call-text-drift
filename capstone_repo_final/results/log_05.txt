@@ -1,0 +1,24 @@
+sentences 150000
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]Loading weights: 100%|██████████| 201/201 [00:00<00:00, 39050.22it/s]
+/home/claude/capstone/src/05_finbert.py:43: DeprecationWarning: torch.ao.quantization is deprecated and will be removed in 2.10. 
+For migrations of users: 
+1. Eager mode quantization (torch.ao.quantization.quantize, torch.ao.quantization.quantize_dynamic), please migrate to use torchao eager mode quantize_ API instead 
+2. FX graph mode quantization (torch.ao.quantization.quantize_fx.prepare_fx,torch.ao.quantization.quantize_fx.convert_fx, please migrate to use torchao pt2e quantization API instead (prepare_pt2e, convert_pt2e) 
+3. pt2e quantization has been migrated to torchao (https://github.com/pytorch/ao/tree/main/torchao/quantization/pt2e) 
+see https://github.com/pytorch/ao/issues/2259 for more details
+  model = torch.quantization.quantize_dynamic(model, {torch.nn.Linear}, dtype=torch.qint8)   # int8: ~2x faster on CPU
+/usr/local/lib/python3.13/site-packages/torch/ao/nn/quantized/modules/utils.py:72: UserWarning: torch.quantize_per_tensor, torch.quantize_per_channel and other quantized tensor creation functions that produce tensors with dtype torch.quint8, torch.qint8, and torch.qint32 are deprecated and will be removed in a future PyTorch release. Please see https://github.com/pytorch/pytorch/issues/184982 for more information. (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/quantized/Quantizer.cpp:111.)
+  qweight = torch.quantize_per_tensor(
+chunk 0 3000
+chunk 250 3000
+chunk 500 3000
+chunk 750 3000
+chunk 1000 3000
+chunk 1250 3000
+chunk 1500 3000
+chunk 1750 3000
+chunk 2000 3000
+chunk 2250 3000
+chunk 2500 3000
+chunk 2750 3000
+(3000, 9)
